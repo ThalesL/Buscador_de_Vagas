@@ -1,10 +1,25 @@
 # 🟦 Indeed — Buscador de Vagas Roles
-*Last updated: 2026-11-28 05:01 UTC*
+*Last updated: 2026-11-28 22:15 UTC*
 
-**1 new role(s)** since last run · 6 total in last 24h
+**3 new role(s)** since last run · 4 total in last 24h
 
-### [ESTOQUISTA - ADIDAS ORIGINALS - IPANEMA/RJ (CONTRATAÇÃO PARA TEMPORADA)](https://br.indeed.com/viewjob?jk=035d74aece041f89) — Grupo Nomura
-- 📍 **Location:** Rio de Janeiro, RJ, Brazil
+### [Auxiliar de Logística](https://br.indeed.com/viewjob?jk=12eee3b85de317db) — NEW VITALITY COMÉRCIO DE UTILITÁRIA LTDA
+- 📍 **Location:** Duque de Caxias, RJ, Brazil
+- 💰 **Salary:** $1963.33/mo
 - **Work mode:** On-site
-- **Job type:** contract
-- 🕒 **Posted:** 2026-11-27
+- **Job type:** fulltime, contract
+- 🕒 **Posted:** 2026-11-28
+
+### [Ajudante de Caminhão - Diversos benefícios](https://br.indeed.com/viewjob?jk=62f19a74b1802b40) — Caderno Nacional
+- 📍 **Location:** São João de Meriti, RJ, Brazil
+- 💰 **Salary:** $1749.98/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-11-28
+
+### [Estoquista - Diversos benefícios - (Blue Ferragens)](https://br.indeed.com/viewjob?jk=983b0172a2918326) — Caderno Nacional
+- 📍 **Location:** Rio de Janeiro, RJ, Brazil
+- 💰 **Salary:** $1800/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-11-28
