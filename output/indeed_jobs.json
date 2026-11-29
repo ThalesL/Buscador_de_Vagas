@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-11-29 12:41 UTC",
+  "scraped_at": "2026-11-29 22:16 UTC",
   "total": 1,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Caderno Nacional",
@@ -22,24 +22,5 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Caderno Nacional",
-      "title": "Estoquista - Diversos benefícios - (Santa Lolla)",
-      "location": "Rio de Janeiro, RJ, Brazil",
-      "url": "https://br.indeed.com/viewjob?jk=c8c2f65885fa4fae",
-      "direct_url": "https://cadernonacional.com.br/vagas/estoquista/87192154?source=Indeed",
-      "company_url": "https://br.indeed.com/cmp/Caderno-Nacional",
-      "date_posted": "2026-11-29",
-      "description": "**Estoquista - Atribuições do cargo:** atividades pertinentes ao cargo. Expediente: horário a combinar. Exigências: desejável experiência e conhecimento no segmento de moda e calçados. Benefícios: contrato CLT e salário a combinar.",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    }
-  ]
+  "new_jobs": []
 }
