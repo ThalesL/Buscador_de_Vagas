@@ -1,38 +1,20 @@
 {
-  "scraped_at": "2026-11-29 03:19 UTC",
-  "total": 2,
-  "new_count": 0,
+  "scraped_at": "2026-11-29 12:41 UTC",
+  "total": 1,
+  "new_count": 1,
   "jobs": [
     {
       "company": "Caderno Nacional",
-      "title": "Ajudante de Caminhão - Diversos benefícios",
-      "location": "São João de Meriti, RJ, Brazil",
-      "url": "https://br.indeed.com/viewjob?jk=62f19a74b1802b40",
-      "direct_url": "https://cadernonacional.com.br/vagas/ajudante-de-caminhao/87197961?source=Indeed",
-      "company_url": "https://br.indeed.com/cmp/Caderno-Nacional",
-      "date_posted": "2026-11-28",
-      "description": "Ajudante de Caminhão - Realizar o carregamento e descarregamento de caminhões de gelo. Expediente: das 7h às 15h30. Não é necessária experiência. Benefícios: contrato CLT.\n  \n  \n**Salário:** R$ 1.749,98",
-      "salary": "$1749.98/mo",
-      "salary_source": "direct_data",
-      "salary_currency": "BRL",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    },
-    {
-      "company": "Caderno Nacional",
-      "title": "Estoquista - Diversos benefícios - (Blue Ferragens)",
+      "title": "Estoquista - Diversos benefícios - (Santa Lolla)",
       "location": "Rio de Janeiro, RJ, Brazil",
-      "url": "https://br.indeed.com/viewjob?jk=983b0172a2918326",
-      "direct_url": "https://cadernonacional.com.br/vagas/estoquista/87205316?source=Indeed",
+      "url": "https://br.indeed.com/viewjob?jk=c8c2f65885fa4fae",
+      "direct_url": "https://cadernonacional.com.br/vagas/estoquista/87192154?source=Indeed",
       "company_url": "https://br.indeed.com/cmp/Caderno-Nacional",
-      "date_posted": "2026-11-28",
-      "description": "Estoquista - Realizar vendas de materiais de construção. Organizar e controlar o estoque. Horário das 09h às 18h. Experiência na função. Tipo de contrato CLT. Salário de R$ 1.800,00. À combinar.\n  \n  \n**Salário:** R$ 1.800,00",
-      "salary": "$1800/mo",
-      "salary_source": "direct_data",
-      "salary_currency": "BRL",
+      "date_posted": "2026-11-29",
+      "description": "**Estoquista - Atribuições do cargo:** atividades pertinentes ao cargo. Expediente: horário a combinar. Exigências: desejável experiência e conhecimento no segmento de moda e calçados. Benefícios: contrato CLT e salário a combinar.",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
       "job_type": "fulltime",
       "is_remote": false,
       "work_arrangement": "On-site",
@@ -40,5 +22,24 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "Caderno Nacional",
+      "title": "Estoquista - Diversos benefícios - (Santa Lolla)",
+      "location": "Rio de Janeiro, RJ, Brazil",
+      "url": "https://br.indeed.com/viewjob?jk=c8c2f65885fa4fae",
+      "direct_url": "https://cadernonacional.com.br/vagas/estoquista/87192154?source=Indeed",
+      "company_url": "https://br.indeed.com/cmp/Caderno-Nacional",
+      "date_posted": "2026-11-29",
+      "description": "**Estoquista - Atribuições do cargo:** atividades pertinentes ao cargo. Expediente: horário a combinar. Exigências: desejável experiência e conhecimento no segmento de moda e calçados. Benefícios: contrato CLT e salário a combinar.",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    }
+  ]
 }
