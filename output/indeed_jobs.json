@@ -1,8 +1,26 @@
 {
-  "scraped_at": "2026-11-29 22:16 UTC",
-  "total": 1,
-  "new_count": 0,
+  "scraped_at": "2026-11-30 03:45 UTC",
+  "total": 2,
+  "new_count": 1,
   "jobs": [
+    {
+      "company": "Jobbol",
+      "title": "AUXILIAR OPERACIONAL (Marinho Transporte)",
+      "location": "Rio de Janeiro, RJ, Brazil",
+      "url": "https://br.indeed.com/viewjob?jk=49916d9e4c87e108",
+      "direct_url": "https://www.jobbol.com.br/vaga/185073-auxiliar-operacional?cidade=3243",
+      "company_url": "https://br.indeed.com/cmp/Jobbol",
+      "date_posted": "2026-11-30",
+      "description": "Empresa de Transporte busca profissional Auxiliar Operacional em Rio de Janeiro.\n\nA Marinho Transporte é uma empresa especializada em transporte de passageiros. Com foco na segurança e conforto, a empresa atua no transporte de turistas em roteiros e passeios.\n\n**Responsabilidades:**\n\nAuxiliar na organização das escalas de motoristas. Realizar a liberação dos veículos da frota. Realizar o monitoramento da frota de veículos. Efetuar o lançamento de ordens de serviço. Realizar o checklist dos veículos da frota.\n\nAtuações anteriores em Assistente Operacional, Auxiliar Administrativo, Auxiliar de Logística ou Auxiliar de Serviços Gerais podem indicar afinidade com algumas das atividades desta posição.\n\nEnsino médio completo Necessário experiência\n  \n**Remuneração e Benefícios:**\n\n* Salário: 2501.00\n* Vale Alimentação |Vale Transporte\n\n**Informações adicionais:**\n\n* #VagaUrgente\n* Contrato: Efetivo - Presencial.\n* Período: Tempo Integral\n* Jornada: Escala 12x36.",
+      "salary": "$2501/mo",
+      "salary_source": "direct_data",
+      "salary_currency": "BRL",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    },
     {
       "company": "Caderno Nacional",
       "title": "Estoquista - Diversos benefícios - (Santa Lolla)",
@@ -22,5 +40,24 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "Jobbol",
+      "title": "AUXILIAR OPERACIONAL (Marinho Transporte)",
+      "location": "Rio de Janeiro, RJ, Brazil",
+      "url": "https://br.indeed.com/viewjob?jk=49916d9e4c87e108",
+      "direct_url": "https://www.jobbol.com.br/vaga/185073-auxiliar-operacional?cidade=3243",
+      "company_url": "https://br.indeed.com/cmp/Jobbol",
+      "date_posted": "2026-11-30",
+      "description": "Empresa de Transporte busca profissional Auxiliar Operacional em Rio de Janeiro.\n\nA Marinho Transporte é uma empresa especializada em transporte de passageiros. Com foco na segurança e conforto, a empresa atua no transporte de turistas em roteiros e passeios.\n\n**Responsabilidades:**\n\nAuxiliar na organização das escalas de motoristas. Realizar a liberação dos veículos da frota. Realizar o monitoramento da frota de veículos. Efetuar o lançamento de ordens de serviço. Realizar o checklist dos veículos da frota.\n\nAtuações anteriores em Assistente Operacional, Auxiliar Administrativo, Auxiliar de Logística ou Auxiliar de Serviços Gerais podem indicar afinidade com algumas das atividades desta posição.\n\nEnsino médio completo Necessário experiência\n  \n**Remuneração e Benefícios:**\n\n* Salário: 2501.00\n* Vale Alimentação |Vale Transporte\n\n**Informações adicionais:**\n\n* #VagaUrgente\n* Contrato: Efetivo - Presencial.\n* Período: Tempo Integral\n* Jornada: Escala 12x36.",
+      "salary": "$2501/mo",
+      "salary_source": "direct_data",
+      "salary_currency": "BRL",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    }
+  ]
 }
