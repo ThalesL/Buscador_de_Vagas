@@ -1,5 +1,5 @@
 # 🔥 LinkedIn — Buscador de Vagas Roles
-*Last updated: 2026-11-29 22:13 UTC*
+*Last updated: 2026-12-02 13:07 UTC*
 
 **0 new role(s)** since last run · 0 total in last 1h
 
