@@ -1,83 +1,83 @@
 # 🟦 Indeed — Buscador de Vagas Roles
-*Last updated: 2026-12-01 06:10 UTC*
+*Last updated: 2026-12-02 13:16 UTC*
 
-**13 new role(s)** since last run · 14 total in last 24h
+**14 new role(s)** since last run · 14 total in last 24h
 
-### [Ajudante de Caminhão - EBD PETRÓPOLIS](https://br.indeed.com/viewjob?jk=35bef13f60e83763) — Alpha e Omega Serviços
-- 📍 **Location:** Petrópolis, RJ, Brazil
-- 💰 **Salary:** $1851.90/mo
+### [Operador Logístico](https://br.indeed.com/viewjob?jk=310e595d8223104d) — Rio Quality
+- 📍 **Location:** Rio de Janeiro, RJ, Brazil
+- 💰 **Salary:** $1867/mo
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-01
+- 🕒 **Posted:** 2026-12-02
 
-### [CONFERENTE DE INVENTÁRIO - Centro - Sem experiência (Dom Atacadista)](https://br.indeed.com/viewjob?jk=056f3f52a55f8806) — Jobbol
-- 📍 **Location:** Niterói, RJ, Brazil
+### [Auxiliar de Logística | DMRJ](https://br.indeed.com/viewjob?jk=b40ed0a622b7d5f2) — Damásio Motopeças
+- 📍 **Location:** Rio de Janeiro, RJ, Brazil
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-11-30
+- 🕒 **Posted:** 2026-12-02
 
-### [Ajudante de Carga e Descarga](https://br.indeed.com/viewjob?jk=8e0c06ad36f60d20) — NOVA BONI
+### [ESTOQUISTA - Sem experiência (Dimona)](https://br.indeed.com/viewjob?jk=8e0ea96d905f088a) — Jobbol
 - 📍 **Location:** Rio de Janeiro, RJ, Brazil
-- 💰 **Salary:** $1000–$1700/mo
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-01
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-02
 
-### [Deposista (Carga e descarga de caminhão) - Copacabana - Salário: R$ 2.000,00](https://br.indeed.com/viewjob?jk=f4794c59567df220) — Supermercados Zona Sul
+### [Auxiliar de Logística](https://br.indeed.com/viewjob?jk=292984352c6c6190) — TD X 
 - 📍 **Location:** Rio de Janeiro, RJ, Brazil
 - 💰 **Salary:** $2000/mo
 - **Work mode:** On-site
 - 🕒 **Posted:** 2026-12-01
 
-### [CONFERENTE - LOGISTICA - CD RJ](https://br.indeed.com/viewjob?jk=fe0f123c5b3a89c4) — CARREFOUR & SAM'S
+### [Auxiliar de Logística (carga e descarga)](https://br.indeed.com/viewjob?jk=08a35653cc027824) — americanas s.a.
+- 📍 **Location:** Seropédica, RJ, Brazil
+- **Work mode:** On-site
+- **Job type:** contract
+- 🕒 **Posted:** 2026-12-01
+
+### [AMBEV I Conferente de Armazém (CDD Jacarepaguá)](https://br.indeed.com/viewjob?jk=dfe832afd096b206) — Ambev
+- 📍 **Location:** Rio de Janeiro, RJ, Brazil
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-02
+
+### [AMBEV I Conferente de Armazém (Pavuna/ RJ)](https://br.indeed.com/viewjob?jk=bf94b04fc426ffe0) — Ambev
+- 📍 **Location:** Rio de Janeiro, RJ, Brazil
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-02
+
+### [Conferente](https://br.indeed.com/viewjob?jk=25b2ce93e249f7f8) — Clio Style
 - 📍 **Location:** Duque de Caxias, RJ, Brazil
 - **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-02
+
+### [Estoquista.](https://br.indeed.com/viewjob?jk=d0c7a416c682a0b1) — MotoChefe Brasil - GOMES
+- 📍 **Location:** Rio de Janeiro, RJ, Brazil
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-02
+
+### [Estoquista - Lemap Distribuidora de Autopeças](https://br.indeed.com/viewjob?jk=cf5941adaceecd43) — Trabalhe em um de nossos clientes
+- 📍 **Location:** Niterói, RJ, Brazil
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-02
+
+### [Estoquista.](https://br.indeed.com/viewjob?jk=a9d2ba59477a572e) — GOMES COMERCIO E CONSULTORIA LTDA
+- 📍 **Location:** Rio de Janeiro, RJ, Brazil
+- **Work mode:** On-site
 - 🕒 **Posted:** 2026-12-01
 
-### [Carga e descarga de caminhão - URCA - Salário 2000,00](https://br.indeed.com/viewjob?jk=02843c4eee6a66fe) — Supermercados Zona Sul
-- 📍 **Location:** Rio de Janeiro, RJ, Brazil
+### [Estoquista](https://br.indeed.com/viewjob?jk=488675e0d5179293) — RH Bares
+- 📍 **Location:** Botafogo, RJ, Brazil
 - 💰 **Salary:** $2000/mo
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-11-30
-
-### [Estoquista/Conferente/Repositor](https://br.indeed.com/viewjob?jk=a67d7e3ccdb5f0e6) — Unifort Uniformes Profissionais Comércio e Confecções LTDA
-- 📍 **Location:** Tijuca, RJ, Brazil
-- 💰 **Salary:** $2000/mo
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-11-30
-
-### [Estoquista/Repositor](https://br.indeed.com/viewjob?jk=4770e4fb5682d0fd) — Star Brink Brinquedos
-- 📍 **Location:** Rio de Janeiro, RJ, Brazil
-- 💰 **Salary:** $1725–$2000/mo
-- **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-11-30
+- 🕒 **Posted:** 2026-12-01
 
-### [Estoquista](https://br.indeed.com/viewjob?jk=b2548fa1b6f6ef0d) — SAP COMERCIO E RESTAURANTE LTDA
-- 📍 **Location:** Rio de Janeiro, RJ, Brazil
-- 💰 **Salary:** $1982/mo
+### [Estoquista de loja](https://br.indeed.com/viewjob?jk=c2ee21b875f4c413) — CASSIGELICA ME
+- 📍 **Location:** Campo Grande, RJ, Brazil
+- 💰 **Salary:** $1621–$2336/mo
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-11-30
+- 🕒 **Posted:** 2026-12-01
 
-### [Estoquista](https://br.indeed.com/viewjob?jk=7c4c40197ca19be0) — Fattu do Brasil
-- 📍 **Location:** Rio de Janeiro, RJ, Brazil
+### [Estoquista – Loja de Artigos Esportivos – R$ 1.712,00 – Urca/RJ](https://br.indeed.com/viewjob?jk=e2566be226fdb78c) — FUNDAÇÃO MUDES
+- 📍 **Location:** Urca, RJ, Brazil
+- 💰 **Salary:** $1712/mo
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-11-30
-
-### [ESTOQUISTA - ADIDAS PERFORMANCE BARRA SHOPPING/RIO DE JANEIRO (CONTRATAÇÃO PARA TEMPORADA)](https://br.indeed.com/viewjob?jk=0c34c340ea2ed234) — Grupo Nomura
-- 📍 **Location:** Rio de Janeiro, RJ, Brazil
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-11-30
-
-### [ESTOQUISTA | SONHO DOS PÉS | BONSUCESSO](https://br.indeed.com/viewjob?jk=bf71438484b62610) — SONHO DOS PÉS
-- 📍 **Location:** Bonsucesso, RJ, Brazil
-- 💰 **Salary:** $1630–$1712/mo
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-11-30
-
-### [Estoquista 1 - Júnior](https://br.indeed.com/viewjob?jk=0351a9da68e6edf5) — Rio Beach Club
-- 📍 **Location:** Rio de Janeiro, RJ, Brazil
-- 💰 **Salary:** $1972.84/mo
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-11-30
+- 🕒 **Posted:** 2026-12-01
