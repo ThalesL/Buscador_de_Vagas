@@ -1,22 +1,54 @@
 # 🟦 Indeed — Buscador de Vagas Roles
-*Last updated: 2026-12-04 09:19 UTC*
+*Last updated: 2026-12-04 22:45 UTC*
 
-**3 new role(s)** since last run · 7 total in last 24h
+**8 new role(s)** since last run · 8 total in last 24h
 
-### [Auxiliar Operacional de Logística](https://br.indeed.com/viewjob?jk=e0ee765a5d936ad1) — Zamed Logística
-- 📍 **Location:** Maricá, RJ, Brazil
-- 💰 **Salary:** $1839/mo
+### [Auxiliar de Expedição](https://br.indeed.com/viewjob?jk=35de0ca12bfa8481) — Metalúrgica Mor S/A
+- 📍 **Location:** Barra do Piraí, RJ, Brazil
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-04
+
+### [Conferente](https://br.indeed.com/viewjob?jk=ecccaf1f4984c952) — Intercargas encomendas e carga Ltda
+- 📍 **Location:** Duque de Caxias, RJ, Brazil
+- 💰 **Salary:** $2087.69/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-03
+- 🕒 **Posted:** 2026-12-04
 
-### [Auxiliar Operacional](https://br.indeed.com/viewjob?jk=09a0b0ab95c2d6db) — CIEDS
-- 📍 **Location:** Rio de Janeiro, RJ, Brazil
-- 💰 **Salary:** $1871.99/mo
+### [Conferente De Carga E Descarga](https://br.indeed.com/viewjob?jk=cd601c83c6ad6d44) — Guapi Papéis
+- 📍 **Location:** Guapimirim, RJ, Brazil
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-03
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-04
 
-### [Analista de Segurança da Informação - Governança - Presencial Rio de Janeiro](https://br.indeed.com/viewjob?jk=81dcf4dbd8c5c9cc) — Every Cybersecurity, GRC and Privacy Solutions
-- 📍 **Location:** Rio de Janeiro, RJ, Brazil
+### [Conferente de Almoxarifado](https://br.indeed.com/viewjob?jk=030dad752c35c46e) — DOM ATACADISTA
+- 📍 **Location:** Queimados, RJ, Brazil
+- 💰 **Salary:** $2120/mo
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-03
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-04
+
+### [Estoquista](https://br.indeed.com/viewjob?jk=5bc81b8afc7d23e6) — So_lo e Venga!
+- 📍 **Location:** Leblon, RJ, Brazil
+- 💰 **Salary:** $2232.58/mo
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-04
+
+### [Estoquista](https://br.indeed.com/viewjob?jk=c1fc9bbe9cfb88fa) — Grupo So_ven
+- 📍 **Location:** Rio de Janeiro, RJ, Brazil
+- 💰 **Salary:** $2232.58/mo
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-04
+
+### [Estoquista - Anil](https://br.indeed.com/viewjob?jk=9ef16befe2e05349) — Deltamil
+- 📍 **Location:** Rio de Janeiro, RJ, Brazil
+- 💰 **Salary:** $1917/mo
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-04
+
+### [Estoquista](https://br.indeed.com/viewjob?jk=2d4e3d3f192621c4) — Dimel Distribuidora de Materiais Elétricos Ltda
+- 📍 **Location:** Niterói, RJ, Brazil
+- 💰 **Salary:** $1785.42/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-04
