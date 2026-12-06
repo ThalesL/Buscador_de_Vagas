@@ -4515,3 +4515,4 @@
 {"job_count": 6, "run_attempt": "1", "run_id": "47577118859", "timestamp": "2026-12-05T22:29:06Z", "workflow": "indeed"}
 {"job_count": 0, "run_attempt": "1", "run_id": "47578766593", "timestamp": "2026-12-05T22:46:53Z", "workflow": "google_jobs"}
 {"job_count": 3, "run_attempt": "1", "run_id": "47603711922", "timestamp": "2026-12-06T03:31:59Z", "workflow": "indeed"}
+{"job_count": 0, "run_attempt": "1", "run_id": "47605768731", "timestamp": "2026-12-06T04:01:26Z", "workflow": "linkedin"}
