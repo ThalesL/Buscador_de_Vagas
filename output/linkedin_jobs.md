@@ -1,6 +1,9 @@
 # 🔥 LinkedIn — Buscador de Vagas Roles
-*Last updated: 2026-12-07 04:22 UTC*
+*Last updated: 2026-12-09 01:25 UTC*
 
-**0 new role(s)** since last run · 0 total in last 1h
+**1 new role(s)** since last run · 1 total in last 1h
 
-No new roles since the last run.
+### [121 - Auxiliar Operacional de Saúde II](https://www.linkedin.com/jobs/view/4500211123/) — Grupo São Victor
+- 📍 **Location:** Greater Rio de Janeiro
+- 💰 **Salary:** $1,700.00/mo - R$1,800.00/mo
+- 🕒 **Posted:** 2026-12-09
