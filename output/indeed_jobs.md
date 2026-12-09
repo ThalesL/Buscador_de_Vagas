@@ -1,52 +1,24 @@
 # 🟦 Indeed — Buscador de Vagas Roles
-*Last updated: 2026-12-09 01:28 UTC*
+*Last updated: 2026-12-09 13:42 UTC*
 
-**8 new role(s)** since last run · 8 total in last 24h
+**3 new role(s)** since last run · 8 total in last 24h
 
-### [Auxiliar de Logística](https://br.indeed.com/viewjob?jk=571633432314d450) — MULTIPLÁS COM DE PLASTICOS E SERVIÇOS
-- 📍 **Location:** Engenho Novo, RJ, Brazil
-- 💰 **Salary:** $1891.94/mo
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-08
-
-### [121 - Auxiliar Operacional de Saúde II](https://br.indeed.com/viewjob?jk=78f2a0824ab7f1ac) — CLINICA REUNIDAS SAO VICTOR LTDA
+### [AUXILIAR DE LOGÍSTICA (Brava Supply)](https://br.indeed.com/viewjob?jk=d3235ed7f78bd27a) — Jobbol
 - 📍 **Location:** Rio de Janeiro, RJ, Brazil
-- 💰 **Salary:** $1800/mo
+- 💰 **Salary:** $2000/mo
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-08
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-09
 
-### [ESTOQUISTA (Drogaria A Original)](https://br.indeed.com/viewjob?jk=2a163ba9456a9dc7) — Jobbol
-- 📍 **Location:** Teresópolis, RJ, Brazil
+### [Operador Logístico](https://br.indeed.com/viewjob?jk=96dbc9675decb3fc) — coenge
+- 📍 **Location:** Rio de Janeiro, RJ, Brazil
+- 💰 **Salary:** $1949–$2720.45/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-08
 
-### [Ajudante De Caminhão](https://br.indeed.com/viewjob?jk=8b6c818ce70c50e5) — KROMASA
-- 📍 **Location:** Ramos, RJ, Brazil
-- 💰 **Salary:** $1735.58/mo
+### [Estoquista de Aviamentos](https://br.indeed.com/viewjob?jk=c6a28dcf4fecd19f) — ATF CONFECÇÕES
+- 📍 **Location:** Zona Norte do Rio de Janeiro, RJ, Brazil
+- 💰 **Salary:** $1754.60/mo
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-08
-
-### [Conferente de Carga e Descarga - Vaga Extensiva a PCD](https://br.indeed.com/viewjob?jk=602ecaec76d48153) — PATRUS TRANSPORTES
-- 📍 **Location:** Duque de Caxias, RJ, Brazil
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-08
-
-### [Conferente de Inventário - Diversos benefícios](https://br.indeed.com/viewjob?jk=507028c02bff2bcd) — Caderno Nacional
-- 📍 **Location:** Niterói, RJ, Brazil
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
-
-### [Estoquista](https://br.indeed.com/viewjob?jk=8b85c42eb63ab731) — Noviq Recrutamento e Seleção
-- 📍 **Location:** Recreio dos Bandeirantes, RJ, Brazil
-- 💰 **Salary:** $1810–$2800/mo
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-08
-
-### [Estoquista Jr](https://br.indeed.com/viewjob?jk=1b1f59d8af12a0e0) — Grupo T.T. Burger
-- 📍 **Location:** Botafogo, RJ, Brazil
-- 💰 **Salary:** $1637/mo
-- **Work mode:** On-site
-- **Job type:** contract
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
