@@ -1,24 +1,47 @@
 # 🟦 Indeed — Buscador de Vagas Roles
-*Last updated: 2026-12-09 13:42 UTC*
+*Last updated: 2026-12-10 05:58 UTC*
 
-**3 new role(s)** since last run · 8 total in last 24h
+**8 new role(s)** since last run · 9 total in last 24h
 
-### [AUXILIAR DE LOGÍSTICA (Brava Supply)](https://br.indeed.com/viewjob?jk=d3235ed7f78bd27a) — Jobbol
+### [Ajudante de Carga e Descarga - Tora Logística](https://br.indeed.com/viewjob?jk=ff2e918ceb352c6f) — Grupo TORA
 - 📍 **Location:** Rio de Janeiro, RJ, Brazil
-- 💰 **Salary:** $2000/mo
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-10
+
+### [Auxiliar Operacional (Estoque)](https://br.indeed.com/viewjob?jk=b44e1aca1265ff62) — Bandanas pub
+- 📍 **Location:** Rio de Janeiro, RJ, Brazil
+- 💰 **Salary:** $1800/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-09
 
-### [Operador Logístico](https://br.indeed.com/viewjob?jk=96dbc9675decb3fc) — coenge
+### [Estoquista](https://br.indeed.com/viewjob?jk=bfc5a4b6bd45900e) — ATTUS COMERCIO
 - 📍 **Location:** Rio de Janeiro, RJ, Brazil
-- 💰 **Salary:** $1949–$2720.45/mo
+- 💰 **Salary:** $1825/mo
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-08
+- 🕒 **Posted:** 2026-12-09
 
-### [Estoquista de Aviamentos](https://br.indeed.com/viewjob?jk=c6a28dcf4fecd19f) — ATF CONFECÇÕES
-- 📍 **Location:** Zona Norte do Rio de Janeiro, RJ, Brazil
-- 💰 **Salary:** $1754.60/mo
+### [Ajudante de Carga e Descarga](https://br.indeed.com/viewjob?jk=773b24614ffbcffb) — ORTOBOM
+- 📍 **Location:** Queimados, RJ, Brazil
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-10
+
+### [Estoquista - Noturno](https://br.indeed.com/viewjob?jk=608ecf44f3bfb15e) — UNILIDER DISTRIBUIDORA
+- 📍 **Location:** São João de Meriti, RJ, Brazil
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-10
+
+### [Estoquista (Turno da tarde)](https://br.indeed.com/viewjob?jk=ea1e62ca6fc360ac) — UNILIDER DISTRIBUIDORA
+- 📍 **Location:** São João de Meriti, RJ, Brazil
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-10
+
+### [Conferente](https://br.indeed.com/viewjob?jk=110ba07b9eaf96fa) — Vigor Alimentos
+- 📍 **Location:** Barra do Piraí, RJ, Brazil
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-10
+
+### [CONFERENTE CD - LOGISTICA - CD RJ](https://br.indeed.com/viewjob?jk=798a3fea8a505ac9) — CARREFOUR & SAM'S
+- 📍 **Location:** Duque de Caxias, RJ, Brazil
 - **Work mode:** On-site
 - 🕒 **Posted:** 2026-12-09
