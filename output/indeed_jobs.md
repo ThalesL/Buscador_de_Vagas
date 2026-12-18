@@ -1,20 +1,16 @@
 # 🟦 Indeed — Buscador de Vagas Roles
-*Last updated: 2026-12-17 23:56 UTC*
+*Last updated: 2026-12-18 05:57 UTC*
 
-**3 new role(s)** since last run · 10 total in last 24h
+**2 new role(s)** since last run · 8 total in last 24h
 
-### [AUXILIAR DE LOGÍSTICA - Freguesia (Tree-lhar RH)](https://br.indeed.com/viewjob?jk=76eaf2d0b136aff7) — Jobbol
+### [ESTOQUISTA - Vargem Pequena (Lilipe Festas e Eventos)](https://br.indeed.com/viewjob?jk=a58bde41ba1650f3) — Jobbol
 - 📍 **Location:** Rio de Janeiro, RJ, Brazil
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-17
+- 🕒 **Posted:** 2026-12-18
 
-### [ESTOQUISTA | METROPOLITANO | RJ](https://br.indeed.com/viewjob?jk=6c177e3ee992e502) — Grupo Drumattos
+### [AJUDANTE DE CARGA E DESCARGA](https://br.indeed.com/viewjob?jk=f6b1cd736e34da83) — RJ TERMINAIS DE CARGAS LTDA
 - 📍 **Location:** Rio de Janeiro, RJ, Brazil
+- 💰 **Salary:** $1780/mo
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-17
-
-### [Estoquista de Loja - Niterói](https://br.indeed.com/viewjob?jk=e86ceb7d28bd6acd) — Grupo LEV
-- 📍 **Location:** Niterói, RJ, Brazil
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-17
+- 🕒 **Posted:** 2026-12-18
