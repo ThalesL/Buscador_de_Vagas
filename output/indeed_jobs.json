@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-19 19:20 UTC",
+  "scraped_at": "2026-12-19 22:35 UTC",
   "total": 3,
-  "new_count": 2,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Caderno Nacional",
@@ -58,42 +58,5 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Caderno Nacional",
-      "title": "Auxiliar de Expedição - Sem experiência",
-      "location": "Rio de Janeiro, RJ, Brazil",
-      "url": "https://br.indeed.com/viewjob?jk=f02935a9a8612207",
-      "direct_url": "https://cadernonacional.com.br/vagas/auxiliar-de-expedicao/87340788?source=Indeed",
-      "company_url": "https://br.indeed.com/cmp/Caderno-Nacional",
-      "date_posted": "2026-12-19",
-      "description": "Auxiliar de Expedição - Separação, conferência e organização de mercadorias para expedição; apoiar na carga e descarga; movimentação de materiais e produtos no estoque; conferência de volumes, quantidades e notas fiscais; organização e identificação de produtos para transporte; apoio na paletização e acondicionamento de cargas; controle de entrada e saída de mercadorias; manutenção da limpeza e organização do setor; cumprimento das normas de segurança e procedimentos operacionais. Expediente: seg, ter, qui, sex e dom, das 22h10 às 6h30. Exigência: ensino fundamental completo. Tipo de contrato: temporário. Benefícios: vale transporte, plano de saúde e vale refeição.\n  \n  \n**Salário:** R$ 2.237,45",
-      "salary": "$2237.45/mo",
-      "salary_source": "direct_data",
-      "salary_currency": "BRL",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    },
-    {
-      "company": "Caderno Nacional",
-      "title": "Estoquista - Diversos benefícios",
-      "location": "Rio de Janeiro, RJ, Brazil",
-      "url": "https://br.indeed.com/viewjob?jk=60b23347aa2d3a4c",
-      "direct_url": "https://cadernonacional.com.br/vagas/estoquista/87340779?source=Indeed",
-      "company_url": "https://br.indeed.com/cmp/Caderno-Nacional",
-      "date_posted": "2026-12-19",
-      "description": "Estoquista - Recebimento e conferência de mercadorias e notas fiscais; abastecimento de produtos na loja; conferência e controle de estoque; controle de validade dos produtos; controle de perdas e descartes. Expediente de segunda a sexta-feira, das 9h às 18h, com 1 hora de almoço. Ensino médio completo. Tipo de contrato (CLT). Vale transporte. Oportunidade para estoquista em loja de produtos naturais e suplementação localizada no Shopping Metropolitano Barra, Rio de Janeiro.\n  \n  \n**Salário:** R$ 2.000,00 + VT",
-      "salary": "$2000/mo",
-      "salary_source": "direct_data",
-      "salary_currency": "BRL",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    }
-  ]
+  "new_jobs": []
 }
