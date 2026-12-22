@@ -1,16 +1,11 @@
 # 🟦 Indeed — Buscador de Vagas Roles
-*Last updated: 2026-12-22 03:34 UTC*
+*Last updated: 2026-12-22 10:51 UTC*
 
-**2 new role(s)** since last run · 4 total in last 24h
+**1 new role(s)** since last run · 5 total in last 24h
 
-### [Auxiliar de Logística](https://br.indeed.com/viewjob?jk=0bceec43b4acb925) — MVT LOGISTICA LTDA
-- 📍 **Location:** Magé, RJ, Brazil
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-22
-
-### [CONFERENTE - Campo Grande (Ast Consultoria)](https://br.indeed.com/viewjob?jk=14b135f5f9c55fa2) — Jobbol
+### [Auxiliar de Expedição - Sem experiência](https://br.indeed.com/viewjob?jk=c64382a887de4835) — Caderno Nacional
 - 📍 **Location:** Rio de Janeiro, RJ, Brazil
+- 💰 **Salary:** $2237.45/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-22
