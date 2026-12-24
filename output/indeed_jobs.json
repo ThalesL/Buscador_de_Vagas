@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-24 09:28 UTC",
-  "total": 4,
+  "scraped_at": "2026-12-24 20:53 UTC",
+  "total": 3,
   "new_count": 0,
   "jobs": [
     {
@@ -52,24 +52,6 @@
       "salary_source": "",
       "salary_currency": "",
       "job_type": "",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    },
-    {
-      "company": "Sherwin-Williams",
-      "title": "Estoquista",
-      "location": "Rio de Janeiro, RJ, Brazil",
-      "url": "https://br.indeed.com/viewjob?jk=187ba06241ecba04",
-      "direct_url": "https://click.appcast.io/t/7E8WryEvdqGminlTSp0CHt-9iJpe1RkzsqhVqtrQCdc=",
-      "company_url": "https://br.indeed.com/cmp/Sherwin--williams",
-      "date_posted": "2026-12-23",
-      "description": "Na Sherwin-Williams, nosso objetivo é inspirar e melhorar o mundo, colorindo e protegendo o que importa. Nossas tintas, revestimentos e soluções inovadoras tornam os lugares e espaços no mundo mais brilhantes e mais fortes. As suas habilidades, o seu talento e a sua paixão tornam possível a você, viver este propósito, assim como possibilitam que nossos clientes e a nossa empresa alcancem resultados diferenciados. A Sherwin-Williams reconhece a sua estabilidade, o seu crescimento e entusiasmo e os traduz em possibilidades para o nosso time. As nossas pessoas são a força do nosso sucesso. Por isso, investimos e apoiamos você:\n\nNa sua vida...com reconhecimento, benefícios e flexibilidade para melhorar sua saúde e bem-estar  \nNa sua carreira...com oportunidades de aprender, desenvolver novas habilidades e liberar todo o seu potencial  \nNas suas conexões...com uma equipe inclusiva e comprometida entre nós e com as demais comunidades  \nEstá tudo aqui para você … Faça o Seu **Melhor** Acontecer",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "fulltime",
       "is_remote": false,
       "work_arrangement": "On-site",
       "emails": "",
