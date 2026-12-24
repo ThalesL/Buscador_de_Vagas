@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-24 01:58 UTC",
-  "total": 5,
-  "new_count": 3,
+  "scraped_at": "2026-12-24 09:28 UTC",
+  "total": 4,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Metalúrgica Mor S/A",
@@ -16,24 +16,6 @@
       "salary_source": "",
       "salary_currency": "",
       "job_type": "",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    },
-    {
-      "company": "Jobbol",
-      "title": "ESTOQUISTA - Rio Várzea (Rede Hamburgão)",
-      "location": "Itaboraí, RJ, Brazil",
-      "url": "https://br.indeed.com/viewjob?jk=d1f8fca8dba54d81",
-      "direct_url": "https://www.jobbol.com.br/vaga/246446-estoquista?cidade=3204",
-      "company_url": "https://br.indeed.com/cmp/Jobbol",
-      "date_posted": "2026-12-23",
-      "description": "Comércio Varejista de Alimentos e Produtos de Supermercado busca profissional Estoquista em Itaboraí (Rio Várzea).\n\nAtua no comércio varejista de alimentos e produtos de supermercado. Mantém operações de abastecimento, organização de estoque e atendimento ao consumidor.\n\n**Responsabilidades:**\n\nReceber, conferir e armazenar materiais e produtos no estoque. Controlar a entrada e saída de mercadorias, mantendo a organização do estoque. Realizar inventários periódicos para garantir a acuracidade dos registros. Preparar pedidos para expedição e apoiar na logística interna.\n\nAtuações anteriores em Armazenador, Operador de Armazém, Assistente de Logística ou Controlador de Estoque podem indicar afinidade com algumas das atividades desta posição.\n\nEnsino médio completo Necessário experiência\n  \n**Remuneração e Benefícios:**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Benefícios a combinar\n\n**Informações adicionais:**\n\n* Contrato: Efetivo - Presencial.\n* Período: Tempo Integral\n* Jornada: A combinar",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "fulltime",
       "is_remote": false,
       "work_arrangement": "On-site",
       "emails": "",
@@ -94,60 +76,5 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Metalúrgica Mor S/A",
-      "title": "Auxiliar de Expedição",
-      "location": "Barra do Piraí, RJ, Brazil",
-      "url": "https://br.indeed.com/viewjob?jk=503f7bdab1ebb2f3",
-      "direct_url": "https://atracaodetalentos.totvs.app/vagasmor/502/auxiliar-de-expedicao",
-      "company_url": "https://br.indeed.com/cmp/Metal%C3%BArgica-Mor-S__a",
-      "date_posted": "2026-12-23",
-      "description": "Metalúrgica Mor | Barra do Piraí - RJ | Presencial\n\nDescrição da vaga\n\n* Auxiliar nas tarefas de expedição;\n* Carregar produto de acordo com o pedido;\n* Realizar carga e descarga do produto;\n* Auxiliar na limpeza da parte interna e externa da expedição.\n\nResponsabilidades e atribuições\n\n* Contribuir nas atividades do setor, visando o cumprimento de prazos e condições de entrega.\n* Cumprir as normas de segurança do trabalho, meio ambiente, organização e limpeza do setor.\n\nRequisitos e qualificações\n\n* Alfabetizado;\n* Comprometimento;\n* Atenção;\n* Pro atividade;\n* Disponibilidade para trabalhar em turnos.\n\nRequisitos desejáveis\n\n* Ensino fundamental completo;\n* Conhecimento em informática.\n\nCandidatura simplificada\n\nCandidatura pelo WhatsApp\n\nCandidatura simplificada Candidatura pelo WhatsApp\n\nFaixa salarial\n\nA combinar\n\nRegime de contratação\n\nCLT\n\nBenefícios\n\n* Ótimo ambiente de trabalho\n* Assistência odontológica\n* Assistência médica\n* Refeitório próprio\n* Transporte de qualidade\n* Benefício assiduidade\n* Oportunidade de crescimento\n* PPR\n* Bônus efetivação\n* Bônus temporário\n* Unimed para efetivos\n* Descontos nos produtos Mor\n\nSobre a empresa\n\nSomos uma empresa brasileira que busca criar soluções inovadoras nos setores de verão, térmicos, churrasco, cozinha, utilidades, lavanderia, escadas, móveis, fitness, esportes e kids. Além de itens importados, fabricamos desde piscinas em PVC, churrasqueiras, grelhas, cadeiras de praia, varais, até mesas de passar. Nos últimos anos as garrafas, os bules e as caixas térmicas de excelente qualidade fabricadas em nossa matriz destacaram-se, além da produção própria de alumínio que aumentou a qualidade e ampliou nossa produção de escadas. Com ampla gama de produtos, a Mor é capaz de atender as necessidades dos consumidores mais exigentes com muita variedade, beleza e qualidade sempre com os melhores preços!",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    },
-    {
-      "company": "Alpha e Omega XVII",
-      "title": "Ajudante de Caminhão",
-      "location": "Rio de Janeiro, RJ, Brazil",
-      "url": "https://br.indeed.com/viewjob?jk=091e6a74b87d6942",
-      "direct_url": "https://grupoexcelenciacarreiras.up.railway.app/vagas/ajudante-de-caminhao-vga-2026-035",
-      "company_url": "",
-      "date_posted": "2026-12-23",
-      "description": "Ajudante de Caminhão Oportunidade presencial em TAQUARA, RIO DE JANEIRO. São 2 vagas para atuação em período diurno. Principais atividades • Auxiliar na carga e descarga do caminhão. • Organizar mercadorias durante o transporte e as entregas. • Apoiar o motorista nas atividades relacionadas às entregas. • Ajudar na movimentação de materiais. • Manter o espaço de carga organizado. Diferenciais • Experiência prévia na função. Condições da vaga • Local: TAQUARA, RIO DE JANEIRO. • Modalidade: presencial. • Jornada: escala 5X2, das 06:00 às 16:48. • Turno: diurno. • Contrato: indeterminado. • Início previsto: 05/11/2026. Remuneração e benefícios • Salário: R$ 1.851,90. • Vale-transporte: R$ 10,00 por dia. • Vale-alimentação: R$ 27,00 por dia.",
-      "salary": "$1851.90/mo",
-      "salary_source": "direct_data",
-      "salary_currency": "BRL",
-      "job_type": "",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    },
-    {
-      "company": "Ambev",
-      "title": "AMBEV I Conferente de Armazém - Turno B (CDD CENTRO)",
-      "location": "Rio de Janeiro, RJ, Brazil",
-      "url": "https://br.indeed.com/viewjob?jk=4ad94bcd462e0fed",
-      "direct_url": "https://ambev.gupy.io/job/eyJqb2JJZCI6MTMwNjY1OTksInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed",
-      "company_url": "https://br.indeed.com/cmp/Ambev",
-      "date_posted": "2026-12-24",
-      "description": "Atualmente a nossa Cultura passa por um processo de transformação e evolução. A nossa história e o nosso jeito de ser são marcados por sonhos grandes que nos trouxeram até aqui e que nos enchem de orgulho! Mas acreditamos que o momento de evoluir é sempre o agora e poder fazer isso junto com a nossa gente é o que torna nossa jornada ainda mais incrível.\n\nNossa cultura honra o passado e hoje também é norteada por 3 principais valores que nos guiam para sermos uma cia cada vez mais inclusiva, diversa, colaborativa, tecnológica e conectada ao futuro do mundo e da nossa plataforma de negócios, são eles: Escuta Ativa, Colaboração e Visão de Longo Prazo, cada um abarcando outras competências que fazem parte do nosso jeito de ser. Nos orgulhamos da nossa capacidade de realização e paixão que nos trouxeram até aqui e para continuarmos a evoluir juntos te convidamos a fazer parte também dessa jornada.\n\nPrazer, somos a Ambev e adoraríamos te ter com a gente.\n\nVamos juntos?!\n\n **Responsabilidades e atribuições**\n\nEstamos em busca de um Conferente para o **Turno B**! Se você tem habilidades com Excel (básico/intermediário), é familiarizado com tecnologia (WMS) e possui boa comunicação entre os turnos, esta vaga pode ser ideal para você.\n\nResponsabilidades:\n\n* Conferir caminhões no retorno das rotas.\n* Fechar os mapas operacionais do dia.\n* Gerenciar comodato relacionado às operações logísticas.\n* Desempenhar função no VD (Venda Direta).\n* Liberar mapas para o turno seguinte na rota programada.\n* Realizar ronda de segurança nas instalações.\n\nSe você tem disponibilidade de horário e deseja contribuir ativamente em um ambiente dinâmico, queremos conhecer você!\n\n **Requisitos e qualificações**\n\nPara se candidatar a esta posição, buscamos alguém com ensino fundamental completo, conhecimento sólido em Excel no que tange habilidade com a construção de fórmulas e tabela dinâmica e disponibilidade de horário para o turno B.\n\n **Informações adicionais**\n\nHoje na AMBEV nós trabalhamos com os melhores benefícios para você e também para os seus dependentes legais! Aqui na companhia nós conseguimos te proporcionar:\n\n* **Mais cuidado com a sua saúde** através de Plano Médico, Odontológico, Telemedicina, Seguro de Vida e Wellhub\n* **Saúde mental** com a Telemedicina Dasa\n* Consumir nossos produtos com um super desconto (é isso mesmo, nós temos **venda de produtos para funcionários no precinho!**)\n* Reuniões de final de ano com a família ainda mais prazerosas, pois oferecemos **Cesta de Natal** e ainda brinquedo para quem tem filhos\n* Proteção financeira com a nossa **previdência privada**\n* A possibilidade de você fazer um bom mercado ou comer no restaurante que você gosta com **Vale Alimentação ou Refeição**, pois você poderá optar por um destes benefícios\n* O **vale transporte** é opcional e você pode conferir no modelo da vaga\n* Abono assiduidade\n* **Auxílio Creche** ou **Auxílio babá**\n* **Participação dos Lucros** da companhia\n\nAlém de sonhar, se desenvolver, construir e crescer dentro de um ambiente meritocrático e inclusivo e ser capaz de fazer a diferença unindo as pessoas por um mundo melhor!\n\nTratamento de Dados Pessoais:\n\nPara saber mais sobre como tratamos os seus dados pessoais no contexto de nossos processos seletivos, acesse nossa Política de Privacidade para Candidatos aqui: https://www.ambev.com.br/sites/g/files/wnfebl12286/files/Projetos/Ambev-Institucional/politicas-de-privacidade-candidatos-2026.pdf\n\nENTRE PARA UM TIME QUE SONHA TÃO GRANDE COMO VOCÊ!\n\nSomos milhares de apaixonados e apaixonadas pelo que fazemos. Temos um orgulho imenso do nosso poder de impacto positivo e reconhecemos que, agindo como donos e donas, cada um de nós desempenha um papel fundamental no sucesso do nosso ecossistema. Somado a isso, todas nossas grandes conquistas tem o sabor da colaboração! Nosso sucesso é compartilhado e acreditamos que por meio da colaboração podemos encantar ainda mais o nossos clientes com as marcas que eles amam hoje, ao mesmo tempo em que podemos atender aos gostos de amanhã.\n\nA Nossa Cultura é focada em construir um ambiente inclusivo e colaborativo, onde as pessoas possam ser o melhor delas mesmas - e nos ajudar a ser a nossa melhor versão! Procuramos gente com paixão, curiosidade e coragem para fazer a diferença aqui.\n\nAcolhemos talentos diversos, porque acreditamos que grandes ideias vêm de pessoas com diferentes trajetórias. Oferecemos oportunidades para talentos que estão ingressando no mercado de trabalho e somos apaixonados por impulsionar a nossa gente.\n\n**É trabalhando e crescendo juntos que atingimos o nosso propósito: Sonhamos Grande por um Futuro com Mais Razões para Brindar!**",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    }
-  ]
+  "new_jobs": []
 }
