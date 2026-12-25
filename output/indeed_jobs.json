@@ -1,7 +1,81 @@
 {
-  "scraped_at": "2026-12-25 01:54 UTC",
-  "total": 0,
-  "new_count": 0,
-  "jobs": [],
-  "new_jobs": []
+  "scraped_at": "2026-12-25 09:33 UTC",
+  "total": 2,
+  "new_count": 2,
+  "jobs": [
+    {
+      "company": "Jobbol",
+      "title": "AUXILIAR DE EXPEDIÇÃO - Luz (Auto Som Rio)",
+      "location": "Nova Iguaçu, RJ, Brazil",
+      "url": "https://br.indeed.com/viewjob?jk=2b135c6c5c0c9f58",
+      "direct_url": "https://www.jobbol.com.br/vaga/248488-auxiliar-de-expedicao?cidade=3225",
+      "company_url": "https://br.indeed.com/cmp/Jobbol",
+      "date_posted": "2026-12-25",
+      "description": "Loja de Som e Acessórios Automotivos busca profissional Auxiliar de Expedição em Nova Iguaçu (Luz).\n\nA Auto Som Rio é uma empresa especializada em som e acessórios automotivos, atuando em Nova Iguaçu (RJ). Com foco em personalização, conforto e segurança veicular, oferece soluções completas em centrais multimídia, sistemas de áudio, iluminação em LED, aplicação de películas de controle solar (insulfilm) e equipamentos elétricos. A empresa destaca-se pela qualidade técnica nas instalações e pelo atendimento especializado voltado às necessidades de cada motorista.\n\n**Responsabilidades:**\n\nSeparar, conferir e organizar mercadorias para expedição. Auxiliar no carregamento, descarregamento e movimentação de produtos no setor. Apoiar a conferência de pedidos e a preparação dos itens para entrega.\n\nAtuações anteriores em Auxiliar de Logística, Assistente de Armazenagem, Operador de Logística ou Auxiliar de Transporte podem indicar afinidade com algumas das atividades desta posição.\n\nEnsino médio completo Necessário experiência\n  \n**Remuneração e Benefícios:**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Benefícios a combinar\n\n**Informações adicionais:**\n\n* #VagaUrgente\n* Contrato: Efetivo - Presencial.\n* Período: Tempo Integral\n* Jornada: A combinar",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    },
+    {
+      "company": "Caderno Nacional",
+      "title": "Conferente - Diversos benefícios",
+      "location": "Duque de Caxias, RJ, Brazil",
+      "url": "https://br.indeed.com/viewjob?jk=b38ba6d2801a06d5",
+      "direct_url": "https://cadernonacional.com.br/vagas/conferente/87340255?source=Indeed",
+      "company_url": "https://br.indeed.com/cmp/Caderno-Nacional",
+      "date_posted": "2026-12-25",
+      "description": "**Conferente - Requisitos:** Ensino Médio Completo e experiência na função de Conferente. Principais atividades: conferir mercadorias e materiais recebidos; conferir notas fiscais e pedidos; realizar movimentação de carga; controlar estoque e inventários; organizar e identificar os produtos no estoque; apoiar no controle de expedição e embarques. Benefícios: refeição no local e vale transporte. Local: Campos Elíseos - Duque de Caxias.\n  \n  \n**Salário:** R$ 2.500,00",
+      "salary": "$2500/mo",
+      "salary_source": "direct_data",
+      "salary_currency": "BRL",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "Jobbol",
+      "title": "AUXILIAR DE EXPEDIÇÃO - Luz (Auto Som Rio)",
+      "location": "Nova Iguaçu, RJ, Brazil",
+      "url": "https://br.indeed.com/viewjob?jk=2b135c6c5c0c9f58",
+      "direct_url": "https://www.jobbol.com.br/vaga/248488-auxiliar-de-expedicao?cidade=3225",
+      "company_url": "https://br.indeed.com/cmp/Jobbol",
+      "date_posted": "2026-12-25",
+      "description": "Loja de Som e Acessórios Automotivos busca profissional Auxiliar de Expedição em Nova Iguaçu (Luz).\n\nA Auto Som Rio é uma empresa especializada em som e acessórios automotivos, atuando em Nova Iguaçu (RJ). Com foco em personalização, conforto e segurança veicular, oferece soluções completas em centrais multimídia, sistemas de áudio, iluminação em LED, aplicação de películas de controle solar (insulfilm) e equipamentos elétricos. A empresa destaca-se pela qualidade técnica nas instalações e pelo atendimento especializado voltado às necessidades de cada motorista.\n\n**Responsabilidades:**\n\nSeparar, conferir e organizar mercadorias para expedição. Auxiliar no carregamento, descarregamento e movimentação de produtos no setor. Apoiar a conferência de pedidos e a preparação dos itens para entrega.\n\nAtuações anteriores em Auxiliar de Logística, Assistente de Armazenagem, Operador de Logística ou Auxiliar de Transporte podem indicar afinidade com algumas das atividades desta posição.\n\nEnsino médio completo Necessário experiência\n  \n**Remuneração e Benefícios:**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Benefícios a combinar\n\n**Informações adicionais:**\n\n* #VagaUrgente\n* Contrato: Efetivo - Presencial.\n* Período: Tempo Integral\n* Jornada: A combinar",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    },
+    {
+      "company": "Caderno Nacional",
+      "title": "Conferente - Diversos benefícios",
+      "location": "Duque de Caxias, RJ, Brazil",
+      "url": "https://br.indeed.com/viewjob?jk=b38ba6d2801a06d5",
+      "direct_url": "https://cadernonacional.com.br/vagas/conferente/87340255?source=Indeed",
+      "company_url": "https://br.indeed.com/cmp/Caderno-Nacional",
+      "date_posted": "2026-12-25",
+      "description": "**Conferente - Requisitos:** Ensino Médio Completo e experiência na função de Conferente. Principais atividades: conferir mercadorias e materiais recebidos; conferir notas fiscais e pedidos; realizar movimentação de carga; controlar estoque e inventários; organizar e identificar os produtos no estoque; apoiar no controle de expedição e embarques. Benefícios: refeição no local e vale transporte. Local: Campos Elíseos - Duque de Caxias.\n  \n  \n**Salário:** R$ 2.500,00",
+      "salary": "$2500/mo",
+      "salary_source": "direct_data",
+      "salary_currency": "BRL",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    }
+  ]
 }
