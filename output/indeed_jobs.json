@@ -1,17 +1,35 @@
 {
-  "scraped_at": "2026-12-26 01:50 UTC",
-  "total": 1,
-  "new_count": 0,
+  "scraped_at": "2026-12-26 09:08 UTC",
+  "total": 2,
+  "new_count": 2,
   "jobs": [
     {
-      "company": "Jobbol",
-      "title": "AUXILIAR DE EXPEDIÇÃO - Luz (Auto Som Rio)",
-      "location": "Nova Iguaçu, RJ, Brazil",
-      "url": "https://br.indeed.com/viewjob?jk=2b135c6c5c0c9f58",
-      "direct_url": "https://www.jobbol.com.br/vaga/248488-auxiliar-de-expedicao?cidade=3225",
-      "company_url": "https://br.indeed.com/cmp/Jobbol",
-      "date_posted": "2026-12-25",
-      "description": "Loja de Som e Acessórios Automotivos busca profissional Auxiliar de Expedição em Nova Iguaçu (Luz).\n\nA Auto Som Rio é uma empresa especializada em som e acessórios automotivos, atuando em Nova Iguaçu (RJ). Com foco em personalização, conforto e segurança veicular, oferece soluções completas em centrais multimídia, sistemas de áudio, iluminação em LED, aplicação de películas de controle solar (insulfilm) e equipamentos elétricos. A empresa destaca-se pela qualidade técnica nas instalações e pelo atendimento especializado voltado às necessidades de cada motorista.\n\n**Responsabilidades:**\n\nSeparar, conferir e organizar mercadorias para expedição. Auxiliar no carregamento, descarregamento e movimentação de produtos no setor. Apoiar a conferência de pedidos e a preparação dos itens para entrega.\n\nAtuações anteriores em Auxiliar de Logística, Assistente de Armazenagem, Operador de Logística ou Auxiliar de Transporte podem indicar afinidade com algumas das atividades desta posição.\n\nEnsino médio completo Necessário experiência\n  \n**Remuneração e Benefícios:**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Benefícios a combinar\n\n**Informações adicionais:**\n\n* #VagaUrgente\n* Contrato: Efetivo - Presencial.\n* Período: Tempo Integral\n* Jornada: A combinar",
+      "company": "Caderno Nacional",
+      "title": "Estoquista - Diversos benefícios - (Americas Med)",
+      "location": "Rio de Janeiro, RJ, Brazil",
+      "url": "https://br.indeed.com/viewjob?jk=46f6cbd36bc8c9ca",
+      "direct_url": "https://cadernonacional.com.br/vagas/estoquista/87353794?source=Indeed",
+      "company_url": "https://br.indeed.com/cmp/Caderno-Nacional",
+      "date_posted": "2026-12-26",
+      "description": "**Estoquista - Estoque:** apoiar o controle, a organização e a reposição do estoque; qualidade e segurança: contribuir para a qualidade e a segurança na assistência à saúde; organização: manter materiais organizados e atenção aos procedimentos da área. Horário a combinar. Exigências: comprometido, organizado e proativo; interesse em fazer parte de equipe dedicada à qualidade e à segurança na assistência à saúde. Tipo de contrato CLT.\n  \n  \n**Salário:** A combinar",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    },
+    {
+      "company": "Caderno Nacional",
+      "title": "Estoquista - Diversos benefícios",
+      "location": "Niterói, RJ, Brazil",
+      "url": "https://br.indeed.com/viewjob?jk=5977a2b4c22a4148",
+      "direct_url": "https://cadernonacional.com.br/vagas/estoquista/87348595?source=Indeed",
+      "company_url": "https://br.indeed.com/cmp/Caderno-Nacional",
+      "date_posted": "2026-12-26",
+      "description": "Estoquista - Atividades pertinentes ao cargo. Escala 5x2 + 1 domingo por mês. Exige experiência no cargo, experiência comprovada na função e em restaurante, disponibilidade para noites e fins de semana, gostar de atender bem as pessoas. Preferência para quem mora em Niterói, São Gonçalo ou Itaboraí.\n  \n  \nContrato CLT, salário compatível com o mercado.",
       "salary": "",
       "salary_source": "",
       "salary_currency": "",
@@ -22,5 +40,42 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": []
+  "new_jobs": [
+    {
+      "company": "Caderno Nacional",
+      "title": "Estoquista - Diversos benefícios - (Americas Med)",
+      "location": "Rio de Janeiro, RJ, Brazil",
+      "url": "https://br.indeed.com/viewjob?jk=46f6cbd36bc8c9ca",
+      "direct_url": "https://cadernonacional.com.br/vagas/estoquista/87353794?source=Indeed",
+      "company_url": "https://br.indeed.com/cmp/Caderno-Nacional",
+      "date_posted": "2026-12-26",
+      "description": "**Estoquista - Estoque:** apoiar o controle, a organização e a reposição do estoque; qualidade e segurança: contribuir para a qualidade e a segurança na assistência à saúde; organização: manter materiais organizados e atenção aos procedimentos da área. Horário a combinar. Exigências: comprometido, organizado e proativo; interesse em fazer parte de equipe dedicada à qualidade e à segurança na assistência à saúde. Tipo de contrato CLT.\n  \n  \n**Salário:** A combinar",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    },
+    {
+      "company": "Caderno Nacional",
+      "title": "Estoquista - Diversos benefícios",
+      "location": "Niterói, RJ, Brazil",
+      "url": "https://br.indeed.com/viewjob?jk=5977a2b4c22a4148",
+      "direct_url": "https://cadernonacional.com.br/vagas/estoquista/87348595?source=Indeed",
+      "company_url": "https://br.indeed.com/cmp/Caderno-Nacional",
+      "date_posted": "2026-12-26",
+      "description": "Estoquista - Atividades pertinentes ao cargo. Escala 5x2 + 1 domingo por mês. Exige experiência no cargo, experiência comprovada na função e em restaurante, disponibilidade para noites e fins de semana, gostar de atender bem as pessoas. Preferência para quem mora em Niterói, São Gonçalo ou Itaboraí.\n  \n  \nContrato CLT, salário compatível com o mercado.",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    }
+  ]
 }
