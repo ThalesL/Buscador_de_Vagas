@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-27 10:44 UTC",
+  "scraped_at": "2026-12-27 20:08 UTC",
   "total": 1,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Jobbol",
@@ -22,24 +22,5 @@
       "ats": "Indeed"
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Jobbol",
-      "title": "AUXILIAR DE EXPEDIÇÃO - Campo Grande (Deltamil Porcelanatos)",
-      "location": "Rio de Janeiro, RJ, Brazil",
-      "url": "https://br.indeed.com/viewjob?jk=235492fea1d87647",
-      "direct_url": "https://www.jobbol.com.br/vaga/249336-auxiliar-de-expedicao?cidade=3243",
-      "company_url": "https://br.indeed.com/cmp/Jobbol",
-      "date_posted": "2026-12-27",
-      "description": "Loja de Pisos busca profissional Auxiliar de Expedição em Rio de Janeiro (Campo Grande).\n\nAtua no comércio de materiais de construção, com foco em porcelanatos e revestimentos cerâmicos. Comercializa produtos voltados para obras, reformas e acabamento de ambientes residenciais e comerciais.\n\n**Responsabilidades:**\n\nSeparar, conferir e organizar produtos para expedição conforme as solicitações recebidas. Apoiar o carregamento, a movimentação e a saída de mercadorias de forma segura e organizada. Realizar a identificação e a conferência de volumes, garantindo a correta destinação dos itens. Manter a área de expedição limpa e organizada, colaborando com o fluxo das operações.\n\nAtuações anteriores em Auxiliar de Logística, Assistente de Armazenagem, Operador de Logística ou Auxiliar de Transporte podem indicar afinidade com algumas das atividades desta posição.\n\nEnsino médio completo Necessário experiência\n  \n**Remuneração e Benefícios:**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Benefícios a combinar\n\n**Informações adicionais:**\n\n* #VagaUrgente\n* Contrato: Efetivo - Presencial.\n* Período: Tempo Integral\n* Jornada: A combinar",
-      "salary": "",
-      "salary_source": "",
-      "salary_currency": "",
-      "job_type": "fulltime",
-      "is_remote": false,
-      "work_arrangement": "On-site",
-      "emails": "",
-      "ats": "Indeed"
-    }
-  ]
+  "new_jobs": []
 }
