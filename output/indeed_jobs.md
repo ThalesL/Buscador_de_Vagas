@@ -1,24 +1,23 @@
 # 🟦 Indeed — Buscador de Vagas Roles
-*Last updated: 2026-12-29 07:43 UTC*
+*Last updated: 2026-12-29 22:00 UTC*
 
-**3 new role(s)** since last run · 9 total in last 24h
+**3 new role(s)** since last run · 6 total in last 24h
 
-### [ESTOQUISTA - Nova Belém (Rio Sul Supermercados)](https://br.indeed.com/viewjob?jk=76deea8ddb66a9a4) — Jobbol
-- 📍 **Location:** Japeri, RJ, Brazil
+### [Auxiliar Operacional de Logística](https://br.indeed.com/viewjob?jk=e53bd22817dc2ea1) — Zamed Logística
+- 📍 **Location:** Itaguaí, RJ, Brazil
+- 💰 **Salary:** $1839.37/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-29
 
-### [ESTOQUISTA - Centro - Sem experiência (Riofarma)](https://br.indeed.com/viewjob?jk=76d7913d6255fe46) — Jobbol
-- 📍 **Location:** Rio de Janeiro, RJ, Brazil
-- 💰 **Salary:** $1621/mo
+### [ESTOQUISTA DE VESTUÁRIO](https://br.indeed.com/viewjob?jk=9dcd539468076b5f) — American Pet
+- 📍 **Location:** Niterói, RJ, Brazil
 - **Work mode:** On-site
-- **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-29
 
-### [CONFERENTE - Nova Belém (Rio Sul Supermercados)](https://br.indeed.com/viewjob?jk=ef899354509e996a) — Jobbol
-- 📍 **Location:** Japeri, RJ, Brazil
-- 💰 **Salary:** $3000/mo
+### [Estoquista](https://br.indeed.com/viewjob?jk=79ba1ae0fbf6e14b) — Mrio Comércio de Cosméticos e Alimentos ltda
+- 📍 **Location:** Copacabana, RJ, Brazil
+- 💰 **Salary:** $1725–$1825/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-29
