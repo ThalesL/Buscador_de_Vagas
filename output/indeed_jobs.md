@@ -1,18 +1,21 @@
 # 🟦 Indeed — Buscador de Vagas Roles
-*Last updated: 2026-12-30 21:41 UTC*
+*Last updated: 2026-12-31 01:59 UTC*
 
-**2 new role(s)** since last run · 4 total in last 24h
+**3 new role(s)** since last run · 6 total in last 24h
 
-### [Auxiliar Operacional - Sem experiência](https://br.indeed.com/viewjob?jk=0eca3f303eea55c5) — Caderno Nacional
+### [AUXILIAR DE LOGISTICA](https://br.indeed.com/viewjob?jk=7a4de0aa49706d20) — DUFRIO
 - 📍 **Location:** Rio de Janeiro, RJ, Brazil
-- 💰 **Salary:** $1851.90/mo
+- 💰 **Salary:** $1500–$1712/mo
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
+- 🕒 **Posted:** 2026-12-31
 
-### [Estoquista](https://br.indeed.com/viewjob?jk=bd3b869145eebacf) — JH Consultoria
+### [Auxiliar de Expedição | Rio de Janeiro ( Temporário)](https://br.indeed.com/viewjob?jk=f6662a513d82cb50) — G2L Logística
 - 📍 **Location:** Rio de Janeiro, RJ, Brazil
-- 💰 **Salary:** $2000–$2252.80/mo
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-30
+- **Job type:** contract
+- 🕒 **Posted:** 2026-12-31
+
+### [Conferente](https://br.indeed.com/viewjob?jk=58cc61ff714702f3) — Vigor Alimentos
+- 📍 **Location:** Barra do Piraí, RJ, Brazil
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-31
