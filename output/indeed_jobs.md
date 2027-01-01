@@ -1,6 +1,10 @@
 # 🟦 Indeed — Buscador de Vagas Roles
-*Last updated: 2027-01-01 02:13 UTC*
+*Last updated: 2027-01-01 10:18 UTC*
 
-**0 new role(s)** since last run · 0 total in last 24h
+**1 new role(s)** since last run · 1 total in last 24h
 
-No new roles since the last run.
+### [CONFERENTE - Caju (Klog Logística)](https://br.indeed.com/viewjob?jk=68267b0bced66bd2) — Jobbol
+- 📍 **Location:** Rio de Janeiro, RJ, Brazil
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2027-01-01

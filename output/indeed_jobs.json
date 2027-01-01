@@ -1,7 +1,45 @@
 {
-  "scraped_at": "2027-01-01 02:13 UTC",
-  "total": 0,
-  "new_count": 0,
-  "jobs": [],
-  "new_jobs": []
+  "scraped_at": "2027-01-01 10:18 UTC",
+  "total": 1,
+  "new_count": 1,
+  "jobs": [
+    {
+      "company": "Jobbol",
+      "title": "CONFERENTE - Caju (Klog Logística)",
+      "location": "Rio de Janeiro, RJ, Brazil",
+      "url": "https://br.indeed.com/viewjob?jk=68267b0bced66bd2",
+      "direct_url": "https://www.jobbol.com.br/vaga/255018-conferente?cidade=3243",
+      "company_url": "https://br.indeed.com/cmp/Jobbol",
+      "date_posted": "2027-01-01",
+      "description": "Operadora Logística e Transportadora busca profissional Conferente em Rio de Janeiro (Caju).\n\nA Klog Logística é uma operadora logística especializada em transporte rodoviário de cargas, armazenagem geral e operações portuárias estratégicas. Localizada no Rio de Janeiro, a empresa oferece soluções completas em cross docking, depot de contêineres, REDEX, ova e desova. Com estrutura moderna e equipamentos de grande porte, atua com agilidade, segurança e eficiência na movimentação e gestão da cadeia de suprimentos.\n\n**Responsabilidades:**\n\nConferir mercadorias, volumes e documentos de recebimento e expedição, garantindo a correspondência entre o que foi registrado e o que foi movimentado. Apoiar a organização e a separação de cargas, colaborando para o fluxo adequado de entrada e saída de materiais. Verificar condições aparentes dos itens e comunicar divergências, avarias ou irregularidades identificadas durante as conferências. Apoiar o controle de estoque e a movimentação de produtos, mantendo a precisão das informações operacionais sob sua responsabilidade.\n\nAtuações anteriores em Checador de Mercadorias, Conferente de Estoque, Auditor de Estoque ou Controlador de Qualidade podem indicar afinidade com algumas das atividades desta posição.\n\nEnsino médio completo Necessário experiência\n  \n**Remuneração e Benefícios:**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Benefícios a combinar\n\n**Informações adicionais:**\n\n* #VagaUrgente\n* Contrato: Efetivo - Presencial.\n* Período: Tempo Integral\n* Jornada: A combinar",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "Jobbol",
+      "title": "CONFERENTE - Caju (Klog Logística)",
+      "location": "Rio de Janeiro, RJ, Brazil",
+      "url": "https://br.indeed.com/viewjob?jk=68267b0bced66bd2",
+      "direct_url": "https://www.jobbol.com.br/vaga/255018-conferente?cidade=3243",
+      "company_url": "https://br.indeed.com/cmp/Jobbol",
+      "date_posted": "2027-01-01",
+      "description": "Operadora Logística e Transportadora busca profissional Conferente em Rio de Janeiro (Caju).\n\nA Klog Logística é uma operadora logística especializada em transporte rodoviário de cargas, armazenagem geral e operações portuárias estratégicas. Localizada no Rio de Janeiro, a empresa oferece soluções completas em cross docking, depot de contêineres, REDEX, ova e desova. Com estrutura moderna e equipamentos de grande porte, atua com agilidade, segurança e eficiência na movimentação e gestão da cadeia de suprimentos.\n\n**Responsabilidades:**\n\nConferir mercadorias, volumes e documentos de recebimento e expedição, garantindo a correspondência entre o que foi registrado e o que foi movimentado. Apoiar a organização e a separação de cargas, colaborando para o fluxo adequado de entrada e saída de materiais. Verificar condições aparentes dos itens e comunicar divergências, avarias ou irregularidades identificadas durante as conferências. Apoiar o controle de estoque e a movimentação de produtos, mantendo a precisão das informações operacionais sob sua responsabilidade.\n\nAtuações anteriores em Checador de Mercadorias, Conferente de Estoque, Auditor de Estoque ou Controlador de Qualidade podem indicar afinidade com algumas das atividades desta posição.\n\nEnsino médio completo Necessário experiência\n  \n**Remuneração e Benefícios:**\n\n* Salário: Faixa salarial será informada na entrevista.\n* Benefícios a combinar\n\n**Informações adicionais:**\n\n* #VagaUrgente\n* Contrato: Efetivo - Presencial.\n* Período: Tempo Integral\n* Jornada: A combinar",
+      "salary": "",
+      "salary_source": "",
+      "salary_currency": "",
+      "job_type": "fulltime",
+      "is_remote": false,
+      "work_arrangement": "On-site",
+      "emails": "",
+      "ats": "Indeed"
+    }
+  ]
 }
