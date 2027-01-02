@@ -1,6 +1,6 @@
 # 🟦 Indeed — Buscador de Vagas Roles
-*Last updated: 2027-01-01 21:52 UTC*
+*Last updated: 2027-01-02 02:56 UTC*
 
-**0 new role(s)** since last run · 1 total in last 24h
+**0 new role(s)** since last run · 0 total in last 24h
 
 No new roles since the last run.
